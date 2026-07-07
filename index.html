@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outlaw Roads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Outlaw Roads</h1>
+    <p>Small town. Big choices.</p>
+  </header>
+
+  <section class="dashboard">
+    <div class="card">
+      <h2 id="playerName">Rookie</h2>
+      <p>Day: <span id="day">1</span></p>
+      <p>Money: $<span id="money">500</span></p>
+      <p>Health: <span id="health">100</span>%</p>
+      <p>Wanted: <span id="wanted">0</span></p>
+      <p>Reputation: <span id="rep">0</span></p>
+      <p>Car: <span id="car">Old Sedan</span></p>
+      <p>Status: <span id="status">Free</span></p>
+    </div>
+
+    <div class="card">
+      <h2>Actions</h2>
+      <div class="grid">
+        <button onclick="nextDay()">Next Day</button>
+        <button onclick="workJob()">Work Legal Job</button>
+        <button onclick="doMission()">Find Mission</button>
+        <button onclick="layLow()">Lay Low</button>
+        <button onclick="buyCar()">Buy Better Car</button>
+        <button onclick="heal()">Visit Doctor</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Current Mission</h2>
+    <div id="missionBox" class="mission-box">
+      Click “Find Mission” to get started.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Life Feed</h2>
+    <div id="log" class="log"></div>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
